@@ -1,0 +1,169 @@
+{
+  "slug": "quiz-02",
+  "title": "龍騰英語高一上學期第七課字彙，小測驗，(Set 02)",
+  "heading": "龍騰英語高一上學期第七課字彙，小測驗，(Set 02)",
+  "subtitle": "英語字彙填充題練習",
+  "footerText": "多作答、多練習，讓課文用到的英語單字加深印象。",
+  "questions": [
+    {
+      "id": 1,
+      "clue": "a________t",
+      "answer": "applicant",
+      "sentenceBefore": "Every ",
+      "sentenceAfter": " must pass a short English oral interview before being invited to the final selection camp.",
+      "hint": "名詞「申請人」，指提出申請的人。"
+    },
+    {
+      "id": 2,
+      "clue": "p________t",
+      "answer": "pursuit",
+      "sentenceBefore": "The ",
+      "sentenceAfter": " of excellence requires consistent practice rather than last-minute cramming.",
+      "hint": "名詞「追求」，作主詞，搭配 the pursuit of + 名詞。"
+    },
+    {
+      "id": 3,
+      "clue": "g________g",
+      "answer": "glaring",
+      "sentenceBefore": "The ",
+      "sentenceAfter": " afternoon sun reflected off the glass buildings, making it difficult for drivers to see the road.",
+      "hint": "形容詞「刺眼的、耀眼的」，修飾名詞 sun。"
+    },
+    {
+      "id": 4,
+      "clue": "o________a",
+      "answer": "orchestra",
+      "sentenceBefore": "She practices the violin four hours a day because she dreams of joining the national youth ",
+      "sentenceAfter": ".",
+      "hint": "名詞「管弦樂團」，作 joining 的受詞。"
+    },
+    {
+      "id": 5,
+      "clue": "a________y",
+      "answer": "apply",
+      "sentenceBefore": "You need to ",
+      "sentenceAfter": " for the exchange program before the end of this month if you want to join next semester.",
+      "hint": "動詞「申請」，常用搭配為 apply for + 申請項目。"
+    },
+    {
+      "id": 6,
+      "clue": "e________t",
+      "answer": "encouragement",
+      "sentenceBefore": "With constant ",
+      "sentenceAfter": " from her coach and classmates, she overcame her fear of speaking in public.",
+      "hint": "名詞「鼓勵」，置於介系詞 with 與形容詞 constant 之後。"
+    },
+    {
+      "id": 7,
+      "clue": "m__e a l____g",
+      "answer": "make a living",
+      "sentenceBefore": "Many street performers in the city center ",
+      "sentenceAfter": " by playing music and painting portraits for tourists.",
+      "hint": "片語「謀生、維持生計」，常見搭配為 make a living by + V-ing。"
+    },
+    {
+      "id": 8,
+      "clue": "a________n",
+      "answer": "application",
+      "sentenceBefore": "Please submit your completed ",
+      "sentenceAfter": " along with your high school transcript and recommendation letters.",
+      "hint": "名詞「申請、申請書」，由 apply 轉變而來，句中作 your 的受詞。"
+    },
+    {
+      "id": 9,
+      "clue": "s________m",
+      "answer": "slum",
+      "sentenceBefore": "Local charities are working hard to provide clean water and basic education for children living in the ",
+      "sentenceAfter": ".",
+      "hint": "名詞「貧民窟」，置於定冠詞 the 之後。"
+    },
+    {
+      "id": 10,
+      "clue": "s________h",
+      "answer": "screech",
+      "sentenceBefore": "The driver slammed on the brakes, causing the tires to ",
+      "sentenceAfter": " loudly across the wet asphalt.",
+      "hint": "動詞「發出尖銳刺耳的聲音」，指輪胎緊急煞車時的摩擦聲。"
+    },
+    {
+      "id": 11,
+      "clue": "i________t",
+      "answer": "instrument",
+      "sentenceBefore": "Learning to play a musical ",
+      "sentenceAfter": ", such as the cello or piano, requires daily patience and focus.",
+      "hint": "名詞「樂器；器具」，此處指大提琴或鋼琴等樂器。"
+    },
+    {
+      "id": 12,
+      "clue": "d________e",
+      "answer": "dazzle",
+      "sentenceBefore": "The bright stage lights and fast choreography seemed to ",
+      "sentenceAfter": " the audience from the very first song.",
+      "hint": "動詞「使目眩、使讚嘆」，不定詞 to 之後用原形動詞。"
+    },
+    {
+      "id": 13,
+      "clue": "i________e",
+      "answer": "invaluable",
+      "sentenceBefore": "Your detailed feedback on my research draft has been ",
+      "sentenceAfter": " in helping me fix weak arguments.",
+      "hint": "形容詞「極為寶貴的、無價的」，注意字首 in- 並非否定，而是表示高度價值。"
+    },
+    {
+      "id": 14,
+      "clue": "o________s",
+      "answer": "overseas",
+      "sentenceBefore": "The company is expanding its ",
+      "sentenceAfter": " market by opening new branches in Southeast Asia.",
+      "hint": "形容詞「海外的」，置於名詞 market 之前作定語。"
+    },
+    {
+      "id": 15,
+      "clue": "c__e o__t o_f",
+      "answer": "come out of",
+      "sentenceBefore": "A wonderful new friendship can sometimes ",
+      "sentenceAfter": " a simple conversation with a stranger on a train.",
+      "hint": "片語「由……產生、從……中出現」，情態助動詞 can 之後用原形動詞。"
+    },
+    {
+      "id": 16,
+      "clue": "g__t c_____d a___y",
+      "answer": "get carried away",
+      "sentenceBefore": "Don't ",
+      "sentenceAfter": " when shopping online during big sales, or you will end up spending far beyond your budget.",
+      "hint": "片語「過度興奮、得意忘形、失去理智」，助動詞 Don't 之後用原形。"
+    },
+    {
+      "id": 17,
+      "clue": "s________m",
+      "answer": "scream",
+      "sentenceBefore": "A sudden ",
+      "sentenceAfter": " echoed down the hallway when the lights went out during the storm.",
+      "hint": "名詞「尖叫聲」，由不定冠詞 A 與形容詞 sudden 修飾。"
+    },
+    {
+      "id": 18,
+      "clue": "l__k f_____d t_o",
+      "answer": "look forward to",
+      "sentenceBefore": "All the students ",
+      "sentenceAfter": " visiting the science museum next Friday after finishing their midterm tests.",
+      "hint": "片語「期待、盼望」，注意其中的 to 為介系詞，後方須接動名詞（visiting）。"
+    },
+    {
+      "id": 19,
+      "clue": "b________e",
+      "answer": "bare",
+      "sentenceBefore": "They moved into the new apartment while the walls were still ",
+      "sentenceAfter": ", without any paintings or shelves yet.",
+      "hint": "形容詞「光禿禿的、空無一物的」，修飾尚未布置的牆面。"
+    },
+    {
+      "id": 20,
+      "clue": "d________n",
+      "answer": "determination",
+      "sentenceBefore": "Her strong ",
+      "sentenceAfter": " helped her finish the marathon despite leg cramps in the final kilometers.",
+      "hint": "名詞「決心、毅力」，受所有格 Her 與形容詞 strong 修飾。"
+    }
+  ]
+}

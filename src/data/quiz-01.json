@@ -1,0 +1,177 @@
+{
+  "slug": "quiz-01",
+  "title": "龍騰英語高一上學期第七課字彙，小測驗，(Set 01)",
+  "heading": "龍騰英語高一上學期第七課字彙，小測驗，(Set 01)",
+  "subtitle": "英語字彙填充題練習",
+  "footerText": "多作答、多練習，讓課文用到的英語單字加深印象。",
+  "questions": [
+    {
+      "id": 1,
+      "clue": "e________e",
+      "answer": "encourage",
+      "sentenceBefore": "Good teachers ",
+      "sentenceAfter": " students to ask questions rather than simply memorizing formulas.",
+      "hint": "動詞「鼓勵」，常見句型為 encourage + 受詞 + to V。"
+    },
+    {
+      "id": 2,
+      "clue": "p________e",
+      "answer": "pursue",
+      "sentenceBefore": "After graduation, she plans to ",
+      "sentenceAfter": " a career in environmental science and policy.",
+      "hint": "動詞「追求、從事」，不定詞 to 之後用原形動詞，搭配 pursue a career。"
+    },
+    {
+      "id": 3,
+      "clue": "b________y",
+      "answer": "barely",
+      "sentenceBefore": "Because he stayed up until 3 a.m. reviewing notes, he could ",
+      "sentenceAfter": " keep his eyes open during the morning lecture.",
+      "hint": "副詞「幾乎不、勉強」，強調程度微弱（幾乎撐不住眼皮）。"
+    },
+    {
+      "id": 4,
+      "clue": "d________e",
+      "answer": "discourage",
+      "sentenceBefore": "Harsh criticism from adults can easily ",
+      "sentenceAfter": " teenagers from trying unfamiliar activities.",
+      "hint": "動詞「使泄氣、阻止」，常見搭配為 discourage + 受詞 + from + V-ing。"
+    },
+    {
+      "id": 5,
+      "clue": "u________d",
+      "answer": "unload",
+      "sentenceBefore": "Workers arrived at dawn to ",
+      "sentenceAfter": " boxes of fresh fruit and vegetables from the delivery truck.",
+      "hint": "動詞「卸貨、卸下」，不定詞 to 之後用原形動詞，為 load 的反義詞。"
+    },
+    {
+      "id": 6,
+      "clue": "d________e",
+      "answer": "determine",
+      "sentenceBefore": "Test scores alone do not ",
+      "sentenceAfter": " whether a student will succeed in university or future careers.",
+      "hint": "動詞「決定、判定」，助動詞 do not 之後用原形動詞。"
+    },
+    {
+      "id": 7,
+      "clue": "t__s o_f",
+      "answer": "tons of",
+      "sentenceBefore": "Before the final exam, our teacher gave us ",
+      "sentenceAfter": " practice worksheets to help us review key grammar points.",
+      "hint": "片語「大量的、許多的」，可修飾可數或不可數名詞。"
+    },
+    {
+      "id": 8,
+      "clue": "a_s s__n a_s",
+      "answer": "as soon as",
+      "sentenceBefore": "Please send me a text message ",
+      "sentenceAfter": " your flight lands at the airport so I can pick you up.",
+      "hint": "連接詞片語「一……就……」，引導時間副詞子句。"
+    },
+    {
+      "id": 9,
+      "clue": "t________h",
+      "answer": "triumph",
+      "sentenceBefore": "After years of grueling training, the young violinist finally achieved a major musical ",
+      "sentenceAfter": " on the international stage.",
+      "hint": "名詞「勝利、成功、成就」，指經歷困難後取得的重大成功。"
+    },
+    {
+      "id": 10,
+      "clue": "l__k f__r",
+      "answer": "look for",
+      "sentenceBefore": "Volunteers spent the whole afternoon helping the elderly woman ",
+      "sentenceAfter": " her missing house keys in the park.",
+      "hint": "片語「尋找」，用於 help + 受詞 + (to) V 結構中。"
+    },
+    {
+      "id": 11,
+      "clue": "f________l",
+      "answer": "faithful",
+      "sentenceBefore": "He has remained ",
+      "sentenceAfter": " to his promise to volunteer at the local library every Saturday.",
+      "hint": "形容詞「忠實的、守信的」，常用搭配為 be faithful to...。"
+    },
+    {
+      "id": 12,
+      "clue": "d________y",
+      "answer": "dizzy",
+      "sentenceBefore": "Standing on the glass skywalk made her feel a little ",
+      "sentenceAfter": " as she looked straight down.",
+      "hint": "形容詞「頭暈的、暈眩的」，用於 feel + 形容詞 結構。"
+    },
+    {
+      "id": 13,
+      "clue": "c________t",
+      "answer": "concert",
+      "sentenceBefore": "Thousands of fans gathered in the stadium early to get a good view of the outdoor ",
+      "sentenceAfter": " tonight.",
+      "hint": "名詞「演唱會、音樂會」，由定冠詞 the 與形容詞 outdoor 修飾。"
+    },
+    {
+      "id": 14,
+      "clue": "s________w",
+      "answer": "somehow",
+      "sentenceBefore": "Although the heavy rain delayed the bus, we ",
+      "sentenceAfter": " managed to arrive at the station just in time.",
+      "hint": "副詞「不知怎地、設法」，表示在不利條件下仍成功做到某事。"
+    },
+    {
+      "id": 15,
+      "clue": "f________h",
+      "answer": "faith",
+      "sentenceBefore": "Having ",
+      "sentenceAfter": " in your own abilities makes it easier to stay calm when facing tough challenges.",
+      "hint": "名詞「信心、信任」，作 Having 的受詞，常搭配 have faith in...。"
+    },
+    {
+      "id": 16,
+      "clue": "h________y",
+      "answer": "harmoniously",
+      "sentenceBefore": "The different sections of the choir sang ",
+      "sentenceAfter": ", blending their voices into a peaceful melody.",
+      "hint": "副詞「和諧地、融洽地」，修飾動詞 sang。"
+    },
+    {
+      "id": 17,
+      "clue": "p________l",
+      "answer": "potential",
+      "sentenceBefore": "Every student has hidden ",
+      "sentenceAfter": " waiting to be discovered through effort and curiosity.",
+      "hint": "名詞「潛力、潛能」，形容詞 hidden 修飾名詞 potential。"
+    },
+    {
+      "id": 18,
+      "clue": "r________e",
+      "answer": "receive",
+      "sentenceBefore": "Did you ",
+      "sentenceAfter": " the email confirming the time and room number for tomorrow's workshop?",
+      "hint": "動詞「收到」，助動詞 Did 之後用原形動詞。"
+    },
+    {
+      "id": 19,
+      "clue": "s________m",
+      "answer": "scream",
+      "sentenceBefore": "Fans began to ",
+      "sentenceAfter": " with excitement as the singer stepped onto the stage.",
+      "hint": "不及物動詞「尖叫」，不定詞 to 之後用原形動詞。"
+    },
+    {
+      "id": 20,
+      "clue": "p________l",
+      "answer": "potential",
+      "sentenceBefore": "Renewable solar energy has ",
+      "sentenceAfter": " benefits for reducing carbon emissions in sunny regions.",
+      "hint": "形容詞「潛在的」，修飾後方名詞 benefits。"
+    },
+    {
+      "id": 21,
+      "clue": "o________s",
+      "answer": "overseas",
+      "sentenceBefore": "Many graduates decide to study ",
+      "sentenceAfter": " to experience different cultures and teaching methods.",
+      "hint": "副詞「在海外、往國外」，修飾動詞 study，表示地點／方向。"
+    }
+  ]
+}
